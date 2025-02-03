@@ -5,6 +5,7 @@
 
 - added creating before ele and after ele methods, `createBeforeElement`, `createAfterElement`
 - changed property borderRadius default value to "inherit" from "0px" in Card, Center
+- added Hover in ElevatedButton
 
 ### jiperes
 - changed log from id to provider name
