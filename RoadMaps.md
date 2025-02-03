@@ -11,7 +11,6 @@
 - Limited scope with ProviderScope
 
 ## Components
-- Chips
 - Dialogs API
 - ExpandsPanel
 - Hover
