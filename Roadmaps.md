@@ -1,7 +1,6 @@
 # ROADMAPS
 ## Enhancement
-- routing
-- embed
+- routing (with components)
 - support animation css
 - maybe setState (manage statement with single widget)
 - Limited scope with ProviderScope
