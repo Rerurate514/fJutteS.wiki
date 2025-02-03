@@ -1,6 +1,12 @@
 ## ver 2.?.?
+### components
+- added Chips component
+
 ### jiperes
 - changed log from id to provider name
+
+### others
+- added LVL6 ~ LVL10 in ShadowLevel
 
 ## ver 2.0.1
 ### models
