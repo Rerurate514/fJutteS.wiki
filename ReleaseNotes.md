@@ -8,7 +8,8 @@
 - added Clickable component
 
 - added creating before ele and after ele methods, `createBeforeElement`, `createAfterElement`
-- changed property borderRadius default value to "inherit" from "0px" in Card, Center
+- added property radius to elevatedButton
+- changed property radius default value to "inherit" from "0px" in Card, Center
 - added Hover in ElevatedButton
 
 ### jiperes
