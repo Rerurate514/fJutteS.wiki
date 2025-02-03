@@ -3,8 +3,11 @@
 - routing with components
 - support animation css
 - maybe setState (manage statement with single widget)
-- Limited scope with ProviderScope
 - Ink Animations for Button and more
+
+## Jiperes
+- Provider that does not pollute namespace
+- Limited scope with ProviderScope
 
 ## Components
 - Chips
