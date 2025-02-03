@@ -1,3 +1,3 @@
 # Welcome to the fJutteS wiki!
 - English README -> 
-- Japanese README -> https://github.com/Rerurate514/fJutteS/wiki/Japanese%E2%80%90README
+- Japanese README -> https://github.com/Rerurate514/fJutteS/wiki/Japanese-README
