@@ -24,6 +24,7 @@
 - SnackBar
 - Table
 - TextForm
+- FloatingActionButton
 
 ## Others
 - Build fJutteS Wiki
