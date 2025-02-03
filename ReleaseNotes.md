@@ -1,5 +1,5 @@
 ## ver 2.?.?
-### not critical but destroy features
+### not fatal but destroy features
 - added property BaseCSS from padding, etc in card  
 
 ### components
