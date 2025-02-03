@@ -7,6 +7,7 @@
 
 ### others
 - added LVL6 ~ LVL10 in ShadowLevel
+- changed shodow rendering in ShadowLevel
 
 ## ver 2.0.1
 ### models
