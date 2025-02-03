@@ -1,6 +1,7 @@
 ## ver 2.?.?
 ### components
 - added Chips component
+- added Hover component
 
 - added creating before ele and after ele methods, `createBeforeElement`, `createAfterElement`
 - changed property borderRadius default value to "inherit" from "0px" in Card, Center
