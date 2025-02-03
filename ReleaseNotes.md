@@ -2,6 +2,8 @@
 ### components
 - added Chips component
 
+- changed property borderRadius default value to "inherit" from "0px" in Card, Center
+
 ### jiperes
 - changed log from id to provider name
 
