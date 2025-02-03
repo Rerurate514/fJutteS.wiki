@@ -1,4 +1,3 @@
-# Release Notes
 ## ver 2.?.?
 ### jiperes
 - changed log from id to provider name
