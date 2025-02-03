@@ -7,6 +7,7 @@
 - added Hover component
 - added Clickable component
 
+- added property isJustifySpaceBetween to Row
 - added creating before ele and after ele methods, `createBeforeElement`, `createAfterElement`
 - added property radius to elevatedButton
 - changed property radius default value to "inherit" from "0px" in Card, Center
