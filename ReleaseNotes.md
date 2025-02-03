@@ -10,6 +10,7 @@
 - changed log from id to provider name
 
 ### others
+- added all prpperty getter in BaseCSS
 - added LVL6 ~ LVL10 in ShadowLevel
 - changed shodow rendering in ShadowLevel
 
