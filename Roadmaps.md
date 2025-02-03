@@ -37,6 +37,7 @@
 - ScrollIn
 - TextArea
 - ToolBar
+- Clip
 
 ## Others
 - Build fJutteS Wiki
