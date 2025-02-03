@@ -1,4 +1,7 @@
 ## ver 2.?.?
+### not critical but destroy features
+- added property BaseCSS from padding, etc in card  
+
 ### components
 - added Chips component
 - added Hover component
