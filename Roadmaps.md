@@ -5,6 +5,7 @@
 - support animation css
 - maybe setState (manage statement with single widget)
 - Limited scope with ProviderScope
+- Ink Animations To Button and more
 
 ## components
 - Chips
@@ -21,3 +22,4 @@
 - CheckBox
 - Slider
 - WidgetSlider
+- SnackBar
