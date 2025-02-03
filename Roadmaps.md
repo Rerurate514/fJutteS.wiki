@@ -28,6 +28,11 @@
 - Table
 - TextForm
 - FloatingActionButton
+- CodeBlock
+- CallOuts
+- Quotes
+- Video
+- ScrollIn
 
 ## Others
 - Build fJutteS Wiki
