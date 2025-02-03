@@ -4,6 +4,7 @@
 - support animation css
 - maybe setState (manage statement with single widget)
 - Ink Animations for Button and more
+- build no collapse with one of resetCSS
 
 ## Jiperes
 - Provider that does not pollute namespace
