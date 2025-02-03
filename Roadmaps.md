@@ -5,9 +5,10 @@
 - maybe setState (manage statement with single widget)
 - Ink Animations for Button and more
 - build no collapse with one of resetCSS
+- apply Theme setting
 
 ## Jiperes
-- Provider that does not pollute namespace
+- Provider that does not pollute global namespace
 - Limited scope with ProviderScope
 
 ## Components
