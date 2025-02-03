@@ -35,6 +35,8 @@
 - Quotes
 - Video
 - ScrollIn
+- TextArea
+- ToolBar
 
 ## Others
 - Build fJutteS Wiki
