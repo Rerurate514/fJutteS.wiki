@@ -1,6 +1,7 @@
 ## ver 2.1.2 in developping
 ### components
 - added TextForm component
+- added TextArea component
 - added property child to Box
 
 ## ver 2.1.0
