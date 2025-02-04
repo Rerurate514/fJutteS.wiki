@@ -1,3 +1,7 @@
+## ver 2.1.2 in developping
+### components
+- added property child to Box
+
 ## ver 2.1.0
 ### not fatal but destroy features
 - added property BaseCSS from padding, etc in card  
@@ -6,7 +10,6 @@
 - added Chips component
 - added Hover component
 - added Clickable component
-
 - added property isJustifySpaceBetween to Row
 - added creating before ele and after ele methods, `createBeforeElement`, `createAfterElement`
 - added property radius to elevatedButton
