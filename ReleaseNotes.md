@@ -1,4 +1,4 @@
-## ver 2.?.?
+## ver 2.1.0
 ### not fatal but destroy features
 - added property BaseCSS from padding, etc in card  
 
