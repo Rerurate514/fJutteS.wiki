@@ -12,8 +12,6 @@
 
 ## Components
 - Dialogs API
-- ExpandsPanel
-- Hover
 - List
 - SideBar
 - ProgressBar
