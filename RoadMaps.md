@@ -34,5 +34,8 @@
 - ToolBar
 - Clip
 
+## fix
+- Hover componet is not working
+
 ## Others
 - Build fJutteS Wiki
