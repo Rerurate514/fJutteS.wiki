@@ -30,9 +30,7 @@
 - Quotes
 - Video
 - ScrollIn
-- TextArea
 - ToolBar
-- Clip
 
 ## fix
 - Hover component is not working
