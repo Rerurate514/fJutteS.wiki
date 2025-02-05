@@ -1,4 +1,4 @@
-## ver 2.1.2 in developping
+## ver 2.2.0 in developping
 ### components
 - added TextForm component
 - added TextArea component
