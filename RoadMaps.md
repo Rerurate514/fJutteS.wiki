@@ -35,7 +35,7 @@
 - Clip
 
 ## fix
-- Hover componet is not working
+- Hover component is not working
 
 ## Others
 - Build fJutteS Wiki
