@@ -2,6 +2,7 @@
 ### components
 - added TextForm component
 - added TextArea component
+- added SimpleDialog component
 - added property child to Box
 - fixed Hover not working in Card component
 
