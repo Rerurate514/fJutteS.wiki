@@ -11,7 +11,6 @@
 - Limited scope with ProviderScope
 
 ## Components
-- Dialogs API
 - List
 - SideBar
 - ProgressBar
