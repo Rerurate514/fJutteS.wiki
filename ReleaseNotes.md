@@ -4,7 +4,9 @@
 - added TextArea component
 - added SimpleDialog component
 - added DropDownMenu and DropDownMenuItem
+- added FloatingActionButton component
 - added property child to Box
+- removed right/left padding in ElevatedButton component
 - fixed Hover not working in Card component
 
 ## ver 2.1.0
