@@ -6,6 +6,7 @@
 - added DropDownMenu and DropDownMenuItem
 - added FloatingActionButton component
 - added property child to Box
+- added property clickEffect to Hover
 - removed right/left padding in ElevatedButton component
 - fixed Hover not working in Card component
 
