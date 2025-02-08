@@ -3,6 +3,7 @@
 - added TextForm component
 - added TextArea component
 - added SimpleDialog component
+- added DropDownMenu and DropDownMenuItem
 - added property child to Box
 - fixed Hover not working in Card component
 
