@@ -17,7 +17,6 @@
 - TabBar
 - NavigationDrawers
 - Paginations
-- PullDownMenu
 - CheckBox
 - Slider
 - Page
