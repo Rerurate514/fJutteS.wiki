@@ -31,7 +31,7 @@
 - ToolBar
 
 ## fix
-- Hover component is not working
+
 
 ## Others
 - Build fJutteS Wiki
