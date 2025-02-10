@@ -9,7 +9,6 @@
 
 ## Jiperes
 - Provider that does not pollute global namespace
-- Limited scope with ProviderScope
 
 ## Components
 - List
