@@ -1,4 +1,9 @@
 ## ver 2.3.0 in developping
+## components
+
+
+## others
+- able to specify id in assembleView, default is still "fJutteS-Container"
 
 ## ver 2.2.0
 ### components
