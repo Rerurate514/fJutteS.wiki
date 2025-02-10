@@ -1,6 +1,6 @@
 ## ver 2.3.0 in developping
 ## components
-
+- added ProviderLimitedScope component
 
 ## others
 - able to specify id in assembleView, default is still "fJutteS-Container"
