@@ -22,7 +22,6 @@
 - Page
 - SnackBar
 - Table
-- FloatingActionButton
 - CodeBlock
 - CallOuts
 - Quotes
