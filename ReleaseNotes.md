@@ -1,6 +1,7 @@
 ## ver 2.3.0 in developping
 ## components
 - added ProviderLimitedScope component
+- fixed don't show dataset view name in Widget extends ProviderScope  
 
 ## others
 - able to specify id in assembleView, default is still "fJutteS-Container"
