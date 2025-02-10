@@ -5,6 +5,7 @@
 - Ink Animations for Button and more
 - build no collapse with one of resetCSS
 - apply Theme setting
+- create test library
 
 ## Jiperes
 - Provider that does not pollute global namespace
