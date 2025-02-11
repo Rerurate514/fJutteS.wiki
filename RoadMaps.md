@@ -2,7 +2,6 @@
 - routing with components
 - support animation css
 - maybe setState (manage statement with single widget)
-- Ink Animations for Button and more
 - build no collapse with one of resetCSS
 - apply Theme setting
 - create test library
