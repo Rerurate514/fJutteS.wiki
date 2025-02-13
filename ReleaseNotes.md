@@ -7,6 +7,10 @@
 ## others
 - able to specify id in assembleView, default is still "fJutteS-Container"
 
+## ver 2.2.1
+## components
+- fixed textForm is not able to input text at non-settings, "maxLength" and "minLength"
+
 ## ver 2.2.0
 ### components
 - added TextForm component
