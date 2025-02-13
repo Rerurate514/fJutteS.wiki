@@ -2,7 +2,8 @@
 ## components
 - added ProviderLimitedScope component
 - added InkEffect to Hover and ElevatedButton
-- fixed don't show dataset view name in Widget extends ProviderScope  
+- fixed don't show dataset view name in Widget extends ProviderScope
+- changed SpaceBox property, work it when even not set
 
 ## others
 - able to specify id in assembleView, default is still "fJutteS-Container"
