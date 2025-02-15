@@ -1,6 +1,6 @@
 ## ver 2.3.0 in developping
 ## components
-- added ProviderLimitedScope component
+- added LimitedProviderScope component
 - added InkEffect to Hover and ElevatedButton
 - fixed don't show dataset view name in Widget extends ProviderScope
 - changed SpaceBox property, work it when even not set
