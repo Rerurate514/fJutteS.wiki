@@ -1,15 +1,18 @@
-## ver 2.3.0 in developping
-## components
+## ver 2.4.0
+###
+
+## ver 2.3.0
+### components
 - added LimitedProviderScope component
 - added InkEffect to Hover and ElevatedButton
 - fixed don't show dataset view name in Widget extends ProviderScope
 - changed SpaceBox property, work it when even not set
 
-## others
+### others
 - able to specify id in assembleView, default is still "fJutteS-Container"
 
 ## ver 2.2.1
-## components
+### components
 - fixed textForm is not able to input text at non-settings, "maxLength" and "minLength"
 
 ## ver 2.2.0
