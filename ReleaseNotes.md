@@ -1,5 +1,7 @@
-## ver 2.4.0
-###
+## ver 2.4.0 in developping
+### components
+- added isVerticalCenter property to Row component
+- changed children property in Row component, must expliciytly declare it
 
 ## ver 2.3.0
 ### components
