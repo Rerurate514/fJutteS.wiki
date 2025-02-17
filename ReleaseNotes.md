@@ -2,6 +2,8 @@
 ### components
 - added isVerticalCenter property to Row component
 - changed children property in Row component, must expliciytly declare it
+- changed children property in Column component, must expliciytly declare it
+- changed children property in Stack component, must expliciytly declare it
 
 ## ver 2.3.0
 ### components
