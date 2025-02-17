@@ -9,6 +9,9 @@
 - changed children property in Stack component, must expliciytly declare it
 - ink effect duration shortened in Hover component
 
+### others
+- added onDispose method to View interface
+
 ## ver 2.3.0
 ### components
 - added LimitedProviderScope component
