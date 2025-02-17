@@ -10,6 +10,9 @@
 - Provider that does not pollute global namespace
 
 ## Components
+- Scaffold
+> Header
+> footer
 - List
 - SideBar
 - ProgressBar
