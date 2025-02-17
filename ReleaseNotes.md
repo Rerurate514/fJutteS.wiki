@@ -1,4 +1,4 @@
-## ver 2.4.0 in developping
+## ver 2.4.0
 ### components
 - added ExpandsPanel component
 - added Shrink component
