@@ -1,6 +1,7 @@
 ## ver 2.4.0 in developping
 ### components
 - added ExpandsPanel component
+- added Shrink component
 - added property isVerticalCenter  to Row component
 - added property isHorizontalCenter to Column component
 - changed children property in Row component, must expliciytly declare it
