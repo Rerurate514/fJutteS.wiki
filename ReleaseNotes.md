@@ -4,6 +4,7 @@
 - changed children property in Row component, must expliciytly declare it
 - changed children property in Column component, must expliciytly declare it
 - changed children property in Stack component, must expliciytly declare it
+- ink effect duration be short in Hover component
 
 ## ver 2.3.0
 ### components
