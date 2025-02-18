@@ -1,3 +1,6 @@
+## ver 2.5.0
+### components
+
 ## ver 2.4.0
 ### components
 - added ExpandsPanel component
