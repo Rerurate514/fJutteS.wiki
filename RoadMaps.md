@@ -1,4 +1,5 @@
 ## Enhancement
+- to TypeScript (in developping)
 - routing with components
 - support animation css
 - maybe setState (manage statement with single widget)
