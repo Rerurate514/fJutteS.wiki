@@ -2,6 +2,9 @@
 ### components
 - added property isShownUnderline to Link component
 
+### others
+- added webkitCSS class
+
 ## ver 2.4.0
 ### components
 - added ExpandsPanel component
