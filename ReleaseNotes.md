@@ -8,6 +8,7 @@
 ### others
 - added webkitCSS class
 - added property webkitCSS to TextCSS
+- deleted getter in BaseCSS, FontCSS, TextCSS, WebkitCSS
 
 ## ver 2.4.0
 ### components
