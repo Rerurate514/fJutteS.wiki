@@ -1,5 +1,6 @@
 ## ver 2.5.0 in developping
 ### components
+- added property isShownUnderline to Link component
 
 ## ver 2.4.0
 ### components
