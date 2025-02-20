@@ -1,9 +1,13 @@
 ## ver 2.5.0 in developping
 ### components
 - added property isShownUnderline to Link component
+- added property webkitCSS to Box component
+- added property webkitCSS to Text component
+- added property webkitCSS to Image component
 
 ### others
 - added webkitCSS class
+- added property webkitCSS to TextCSS
 
 ## ver 2.4.0
 ### components
