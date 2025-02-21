@@ -5,11 +5,13 @@
 - added property webkitCSS to Box component
 - added property webkitCSS to Text component
 - added property webkitCSS to Image component
+- changed property border to borderCSS in Box, Card and Chip components
 
 ### others
 - added webkitCSS class
 - added property webkitCSS to TextCSS
 - changed Border name to BorderCSS
+- changed property border to borderCSS in BaseCSS
 - deleted getter in BaseCSS, TextCSS and FontCSS
 
 ## ver 2.4.0
