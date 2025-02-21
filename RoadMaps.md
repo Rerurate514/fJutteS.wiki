@@ -13,8 +13,8 @@
 ## Components
 ### important
 - Scaffold
-- - Header
-- - footer
+  - Header
+  - footer
 - ClippingText
 - gridBox
 
