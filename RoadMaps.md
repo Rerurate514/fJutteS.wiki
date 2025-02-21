@@ -11,9 +11,14 @@
 - Provider that does not pollute global namespace
 
 ## Components
+### important
 - Scaffold
 > Header
 > footer
+- ClippingText
+- gridBox
+
+### medium
 - List
 - SideBar
 - ProgressBar
@@ -31,7 +36,6 @@
 - Video
 - ScrollIn
 - ToolBar
-- ClippingText
 
 ## fix
 
