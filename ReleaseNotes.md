@@ -9,6 +9,7 @@
 ### others
 - added webkitCSS class
 - added property webkitCSS to TextCSS
+- changed Border name to BorderCSS
 - deleted getter in BaseCSS, TextCSS and FontCSS
 
 ## ver 2.4.0
