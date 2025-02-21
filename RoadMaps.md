@@ -31,6 +31,7 @@
 - Video
 - ScrollIn
 - ToolBar
+- ClippingText
 
 ## fix
 
