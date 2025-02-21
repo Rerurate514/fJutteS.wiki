@@ -16,7 +16,9 @@
   - Header
   - footer
 - ClippingText
-- gridBox
+- GridBox
+- CheckBox
+- Toast
 
 ### medium
 - List
@@ -25,7 +27,6 @@
 - TabBar
 - NavigationDrawers
 - Paginations
-- CheckBox
 - Slider
 - Page
 - SnackBar
