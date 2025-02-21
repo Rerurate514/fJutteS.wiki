@@ -5,6 +5,7 @@
 - added property webkitCSS to Box component
 - added property webkitCSS to Text component
 - added property webkitCSS to Image component
+- added property background to Box component
 - changed property border to borderCSS in Box, Card and Chip components
 
 ### others
