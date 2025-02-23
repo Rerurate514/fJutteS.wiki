@@ -1,6 +1,7 @@
 ## ver 2.5.0 in developping
 ### components
 - added ClippingText component
+- added RelativePosition component
 - added property isShownUnderline to Link component
 - added property webkitCSS to Box component
 - added property webkitCSS to Text component
