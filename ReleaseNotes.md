@@ -1,4 +1,4 @@
-## ver 2.5.0 in developping
+## ver 2.5.0
 ### components
 - added ClippingText component
 - added RelativePosition component
