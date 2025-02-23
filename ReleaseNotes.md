@@ -9,6 +9,7 @@
 - added property baseCSS to Column component
 - added property baseCSS to Row component
 - added property baseCSS to Stack component
+- deleted property border in Card component
 - changed property border to borderCSS in Box, Card and Chip components
 
 ### others
