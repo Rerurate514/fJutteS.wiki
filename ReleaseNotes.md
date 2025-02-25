@@ -1,8 +1,14 @@
+## vert 2.6.0 in developping
+### components
+- added Slider component
+
+### others
+- added components tests
+
 ## ver 2.5.0
 ### components
 - added ClippingText component
 - added RelativePosition component
-- added Slider component
 - added property isShownUnderline to Link component
 - added property webkitCSS to Box component
 - added property webkitCSS to Text component
