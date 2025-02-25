@@ -15,8 +15,6 @@
 - Scaffold
   - Header
   - footer
-- ClippingText
-- GridBox
 - CheckBox
 - Toast
 
