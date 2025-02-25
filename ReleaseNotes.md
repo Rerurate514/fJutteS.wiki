@@ -2,6 +2,7 @@
 ### components
 - added ClippingText component
 - added RelativePosition component
+- added Slider component
 - added property isShownUnderline to Link component
 - added property webkitCSS to Box component
 - added property webkitCSS to Text component
