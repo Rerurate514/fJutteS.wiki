@@ -1,9 +1,11 @@
 ## vert 2.6.0 in developping
 ### components
 - added Slider component
+- added Transform component
 
 ### others
 - added components tests
+- added onRendered method to View
 
 ## ver 2.5.0
 ### components
