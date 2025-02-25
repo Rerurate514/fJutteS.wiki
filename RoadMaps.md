@@ -25,7 +25,6 @@
 - TabBar
 - NavigationDrawers
 - Paginations
-- Slider
 - Page
 - SnackBar
 - Table
