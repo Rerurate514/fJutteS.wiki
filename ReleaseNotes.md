@@ -3,6 +3,7 @@
 - added Slider component
 - added Transform component
 - added Accordion component
+- adde Paginations component
 
 ### others
 - added components tests
