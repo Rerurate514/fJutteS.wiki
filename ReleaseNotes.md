@@ -2,6 +2,7 @@
 ### components
 - added Slider component
 - added Transform component
+- added Accordion component
 
 ### others
 - added components tests
