@@ -1,4 +1,4 @@
-## vert 2.6.0
+## ver 2.6.0
 ### components
 - added Slider component
 - added Transform component
