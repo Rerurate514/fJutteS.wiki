@@ -1,3 +1,7 @@
+## ver 2.7.0 in developping
+### components
+- added PageRouter conponent
+
 ## ver 2.6.0
 ### components
 - added Slider component
