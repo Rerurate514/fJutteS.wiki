@@ -2,6 +2,9 @@
 ### components
 - added PageRouter conponent
 
+### jiperes
+- fixed deletable dependency
+
 ## ver 2.6.0
 ### components
 - added Slider component
