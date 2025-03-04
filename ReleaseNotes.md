@@ -1,6 +1,9 @@
 ## ver 2.7.0 in developping
 ### components
-- added PageRouter conponent
+- added PageRouter component
+- added Scaffold component
+- added Header component
+- fixed hover movement
 
 ### jiperes
 - fixed deletable dependency
