@@ -7,6 +7,7 @@
 
 ### jiperes
 - fixed deletable dependency
+- fixed logging in too large object
 
 ## ver 2.6.0
 ### components
