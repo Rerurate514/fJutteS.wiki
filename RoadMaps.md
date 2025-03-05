@@ -1,8 +1,5 @@
 ## Enhancement
 - to TypeScript (in developping)
-- routing with components
-- support animation css
-- maybe setState (manage statement with single widget)
 - build no collapse with one of resetCSS
 - apply Theme setting
 - create test library
@@ -12,13 +9,11 @@
 
 ## Components
 ### important
-- Scaffold
-  - Header
-  - footer
 - CheckBox
-- Toast
+- CodeBlock
 
 ### medium
+- Toast
 - List
 - SideBar
 - ProgressBar
@@ -28,7 +23,6 @@
 - Page
 - SnackBar
 - Table
-- CodeBlock
 - CallOuts
 - Quotes
 - Video
