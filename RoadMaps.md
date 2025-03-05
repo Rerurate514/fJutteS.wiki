@@ -36,7 +36,7 @@
 - ToolBar
 
 ## fix
-
+- logUpdate indexPage speed in ProviderObserver
 
 ## Others
 - Build fJutteS Wiki
