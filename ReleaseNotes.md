@@ -1,3 +1,7 @@
+## ver 2.7.2
+### others
+- fixed not update index.mjs
+
 ## ver 2.7.1
 ### components
 - added lang className to code tag
