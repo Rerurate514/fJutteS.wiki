@@ -1,3 +1,7 @@
+## ver 2.7.1
+### components
+- added lang className to code tag
+
 ## ver 2.7.0
 ### components
 - added PageRouter component
