@@ -1,4 +1,4 @@
-## ver 2.7.0 in developping
+## ver 2.7.0
 ### components
 - added PageRouter component
 - added Scaffold component
