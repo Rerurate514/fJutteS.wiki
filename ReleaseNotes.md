@@ -3,6 +3,7 @@
 - added PageRouter component
 - added Scaffold component
 - added Header component
+- added CodeBlock component
 - fixed hover movement
 
 ### jiperes
