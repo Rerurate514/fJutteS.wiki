@@ -1,3 +1,8 @@
+## ver 2.8.0 in developping
+### components
+- added onPostBuildMethod to LimitedProviderScope
+- added onPreBuildMethod to LimitedProviderScope
+
 ## ver 2.7.2
 ### others
 - fixed not update index.mjs
