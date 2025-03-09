@@ -1,5 +1,6 @@
 ## ver 2.8.0 in developping
 ### components
+- added LangSwitcher component
 - added onPostBuildMethod to LimitedProviderScope
 - added onPreBuildMethod to LimitedProviderScope
 
