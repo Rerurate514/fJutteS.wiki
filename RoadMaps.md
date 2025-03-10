@@ -10,7 +10,6 @@
 ## Components
 ### important
 - CheckBox
-- CodeBlock
 
 ### medium
 - Toast
@@ -19,8 +18,6 @@
 - ProgressBar
 - TabBar
 - NavigationDrawers
-- Paginations
-- Page
 - SnackBar
 - Table
 - CallOuts
@@ -28,9 +25,3 @@
 - Video
 - ScrollIn
 - ToolBar
-
-## fix
-- logUpdate indexPage speed in ProviderObserver
-
-## Others
-- Build fJutteS Wiki
