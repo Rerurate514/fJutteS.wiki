@@ -1,3 +1,7 @@
+## ver 2.8.1
+### others
+- fixed 2.8.0 component export
+
 ## ver 2.8.0
 ### components
 - added LangSwitcher component
