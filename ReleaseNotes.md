@@ -1,8 +1,12 @@
 ## ver 2.8.0 in developping
 ### components
 - added LangSwitcher component
+- added RelativePositionAnimateSwitcher component
 - added onPostBuildMethod to LimitedProviderScope
 - added onPreBuildMethod to LimitedProviderScope
+
+### others
+- changed auto to 50% in RelativePositions
 
 ## ver 2.7.2
 ### others
