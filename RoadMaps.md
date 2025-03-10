@@ -9,6 +9,7 @@
 
 ## Components
 ### important
+- ToggleButton
 - CheckBox
 
 ### medium
