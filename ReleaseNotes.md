@@ -1,4 +1,4 @@
-## ver 2.8.0 in developping
+## ver 2.8.0
 ### components
 - added LangSwitcher component
 - added RelativePositionAnimateSwitcher component
