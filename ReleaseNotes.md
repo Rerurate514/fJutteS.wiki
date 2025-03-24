@@ -1,3 +1,7 @@
+## ver 3.0.0
+### jexts
+- added AppRouter compoentn
+
 ## ver 2.8.1
 ### others
 - fixed 2.8.0 component export
