@@ -3,6 +3,10 @@
 - changed padding to child
 - changed BaseCSS from BorderCSS in Box component
 
+## ver 3.0.1
+### jaterials
+- fixed ElevatedButton baseCSS undefined Error
+
 ## ver 3.0.0
 ### jexts
 - added AppRouter components
