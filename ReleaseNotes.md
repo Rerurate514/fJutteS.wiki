@@ -1,5 +1,6 @@
 ## ver 3.1.0
 ### jaterials
+- changed padding to child
 - changed BaseCSS from BorderCSS in Box component
 
 ## ver 3.0.0
