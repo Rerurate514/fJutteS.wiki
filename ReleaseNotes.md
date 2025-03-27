@@ -1,3 +1,7 @@
+## ver 3.1.0
+### jaterials
+- changed BaseCSS from BorderCSS in Box component
+
 ## ver 3.0.0
 ### jexts
 - added AppRouter components
