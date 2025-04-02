@@ -2,6 +2,7 @@
 ### jaterials
 - changed padding to child
 - changed BaseCSS from BorderCSS in Box component
+- fixed padding movement
 
 ## ver 3.0.1
 ### jaterials
