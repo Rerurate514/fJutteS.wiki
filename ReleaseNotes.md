@@ -1,4 +1,6 @@
 ## ver 3.1.0
+### core
+- eliminated forced override of createWrapView
 ### jaterials
 - changed padding to child
 - changed BaseCSS from BorderCSS in Box component
