@@ -1,3 +1,7 @@
+## ver 4.0.0
+### core
+- delete props, changed to args 
+
 ## ver 3.1.0
 ### core
 - eliminated forced override of createWrapView
