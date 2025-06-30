@@ -1,6 +1,9 @@
 ## ver 4.0.0
 ### core
-- delete props, changed to args 
+- delete props, changed to args
+
+### jiperes
+- changed "build" property name to "builder" in LimitedProviderScope component
 
 ## ver 3.1.0
 ### core
