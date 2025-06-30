@@ -4,6 +4,7 @@
 
 ### jiperes
 - changed "build" property name to "builder" in LimitedProviderScope component
+- changed "watchigProviders" property name to "providers" in LimitedProviderScope component
 
 ## ver 3.1.0
 ### core
