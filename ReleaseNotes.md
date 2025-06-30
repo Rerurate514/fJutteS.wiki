@@ -1,5 +1,9 @@
 ## ver 4.0.0
-### core, jaterials
+### core
+- added updateStyle method to view class
+- changed constructor assemble to asemmble method assemble
+
+### jaterials
 - delete props, changed to args
 
 ### jiperes
